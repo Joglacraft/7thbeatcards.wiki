@@ -12,4 +12,6 @@ and make it true.
 
 Now you can play with the funny debug mode!!
 
-![debug](https://github.com/user-attachments/assets/6a4d006b-d000-4ecc-aafa-7f133ccfe2b5)
+
+
+(its called debug for a reason, shit is NOT finished)
