@@ -1,4 +1,4 @@
-Currently the mod adds 10 new jokers, all based on games from 7th beat games.
+__Currently the mod adds 10 new jokers, all based on games from 7th beat games.
 
 ## No hints here
 
@@ -16,5 +16,4 @@ Every seven gives +7 mult.
 
 ![Practice mode](https://github.com/user-attachments/assets/152bad1b-c0e1-458f-9571-e5559a39d10b)
 
-Gains 5 chips per card discarded. (resets after boss blind)
-#### (starts at -20 chips)
+Gains 5 chips per card discarded. ##### (resets after boss blind) ####### (starts at -20 chips)
