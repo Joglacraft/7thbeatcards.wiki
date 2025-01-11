@@ -63,13 +63,13 @@ Gains x0.2 mult when "Wheel of Fortune" is used.
 
 Gain +7 mult whenever a card with red seal is retriggered.
 
-# DEBUG
-
 ## Logun
 
 ![gun.](https://github.com/user-attachments/assets/522175be-4c82-4a2f-95cc-782e7ee98e24)
 
 Halves blind chip requirements. (dont tell them but this is really just x2 mult)
+
+# DEBUG
 
 ## Test joker
 
