@@ -1,6 +1,6 @@
-There is ONE Spectral card currently and it's locked in debug mode.
+There is ONE Spectral card currently.
 
-# DEBUG
+# REGULAR
 
 ## Twirl
 
