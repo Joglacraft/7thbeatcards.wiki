@@ -18,4 +18,4 @@ Every seven gives +7 mult.
 
 Gains 5 chips per card discarded.
 ##### (resets after boss blind)
-####### (starts at -20 chips)
+###### (starts at -20 chips)
