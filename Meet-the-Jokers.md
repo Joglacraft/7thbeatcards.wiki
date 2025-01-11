@@ -71,14 +71,3 @@ Halves blind chip requirements. (dont tell them but this is really just x2 mult)
 
 # DEBUG
 
-## Test joker
-
-![Testing](https://github.com/user-attachments/assets/1fa3fad0-3b96-42fa-94ae-66f0347d3308)
-
-Test!
-
-## Crysanthemum
-A mage of sorts. Sells flowers at the local graveyard.
-
-![me when insert of obscure reference](https://github.com/user-attachments/assets/7b20246e-acd5-453f-a2b8-47307c865330)
-
