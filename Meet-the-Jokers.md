@@ -56,13 +56,6 @@ Gains x0.2 mult when blind is selected. Loses x0.1 mult when discarding. (mult c
 
 Gains x0.2 mult when "Wheel of Fortune" is used.
 
-## Midspin
-(It's called a midspin cuz you spin it in the middle of your turn)
-
-![Midspin](https://github.com/user-attachments/assets/69d598a9-98e9-405c-9bb2-70a8e08dba93)
-
-Gain +7 mult whenever a card with red seal is retriggered.
-
 ## Logun
 
 ![gun.](https://github.com/user-attachments/assets/522175be-4c82-4a2f-95cc-782e7ee98e24)
